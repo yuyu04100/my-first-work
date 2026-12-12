@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T18:02:21Z",
+  "at": "2026-12-12T09:28:06Z",
   "status": "degraded_x_search",
   "x_index": {
     "attempts": 4,
@@ -10,12 +10,12 @@
     "note": "No X metrics or complete X search API; zero indexed hits does not prove no virality"
   },
   "source_attempts": 66,
-  "source_ok": 23,
-  "source_errors": 34,
-  "unique_results": 114,
+  "source_ok": 21,
+  "source_errors": 36,
+  "unique_results": 157,
   "alert_attempts": 0,
-  "hours_since_previous_run": 16.06,
-  "state_bytes": 786470,
+  "hours_since_previous_run": 15.43,
+  "state_bytes": 786168,
   "fx_x_search": {
     "attempts": 30,
     "qualified_posts": 0,
@@ -77,8 +77,8 @@
   },
   "fx_x_media": {
     "accounts_attempted": 8,
-    "posts": 45,
-    "errors": 4,
+    "posts": 15,
+    "errors": 6,
     "limitation": "Only curated profile media feeds, not search across all X posts"
   }
 }
