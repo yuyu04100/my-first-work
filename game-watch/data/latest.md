@@ -1,10 +1,10 @@
 # Game Signal Watch — Latest
 
-Last run (UTC): **2026-12-17T00:54:01Z**
+Last run (UTC): **2026-12-17T07:11:48Z**
 
-Sources OK: **27** / **66**
-Unique posts found this run: **302**
-Alerts this run: **1**
+Sources OK: **28** / **66**
+Unique posts found this run: **295**
+Alerts this run: **0**
 
 ## Top public-platform signals (not X views)
 
@@ -12,6 +12,7 @@ Alerts this run: **1**
 |---|---|---:|---:|---|
 | bluesky | https://bsky.app/profile/visaigames.bsky.social/post/3n4nh2prwvk2z | 676 | 208 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/ryukiridragon.bsky.social/post/3n4kp5thfvk2y | 480 | 118 | 2026-12-17T00:54:01Z |
+| bluesky | https://bsky.app/profile/deltahead.bsky.social/post/3n4sn544iak22 | 233 | 185 | 2026-12-16T18:54:01Z |
 | bluesky | https://bsky.app/profile/coldbloodinc.studio/post/3n4nzpnbuik2r | 388 | 60 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/thaumana.bsky.social/post/3n4giv3xrzc22 | 241 | 96 | 2026-12-14T23:24:14Z |
 | bluesky | https://bsky.app/profile/bytetupoino.bsky.social/post/3n4egcgws222e | 309 | 55 | 2026-12-17T00:54:01Z |
@@ -28,18 +29,17 @@ Alerts this run: **1**
 | bluesky | https://bsky.app/profile/wapplehouse.bsky.social/post/3n4dnmyekx22u | 88 | 1 | 2026-12-14T23:24:14Z |
 | bluesky | https://bsky.app/profile/matchstick345.bsky.social/post/3n4pqfe3ogk2o | 57 | 10 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/dps2004.bsky.social/post/3n4q3zmizuc2d | 44 | 13 | 2026-12-17T00:54:01Z |
+| bluesky | https://bsky.app/profile/dinosire.com/post/3n4l3rsf2qs2s | 48 | 11 | 2026-12-17T07:11:48Z |
 | bluesky | https://bsky.app/profile/kyla.bsky.social/post/3n4o2pckp7s2j | 75 | 2 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/gemlik-rogue.bsky.social/post/3n4g5uy7lfk2d | 42 | 12 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/leeloopixels.bsky.social/post/3n4spuzhsbc2o | 43 | 10 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/ramiismail.com/post/3n4qwt7rp222u | 70 | 0 | 2026-12-17T00:54:01Z |
-| bluesky | https://bsky.app/profile/automaton-media.com/post/3n4oqexikma2g | 24 | 15 | 2026-12-16T08:00:08Z |
+| bluesky | https://bsky.app/profile/machinefun.bsky.social/post/3n4n35paroc2q | 32 | 12 | 2026-12-17T07:11:48Z |
 | bluesky | https://bsky.app/profile/greyalien.bsky.social/post/3n4p5qmm62s2c | 62 | 1 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/albe117.bsky.social/post/3n4p7wajqls2x | 19 | 14 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/retokore2024.bsky.social/post/3n3mirlbfcc2r | 55 | 2 | 2026-12-01T20:55:06Z |
 | bluesky | https://bsky.app/profile/razorgirl.diy/post/3n4rfu755zc2e | 46 | 4 | 2026-12-17T00:54:01Z |
 | bluesky | https://bsky.app/profile/lukekdev.bsky.social/post/3n4pn3f5wvs2x | 31 | 9 | 2026-12-16T08:00:08Z |
-| bluesky | https://bsky.app/profile/jonka.bsky.social/post/3n4mf7mygiv26 | 45 | 3 | 2026-12-17T00:54:01Z |
-| bluesky | https://bsky.app/profile/artyphex.bsky.social/post/3n4ri7abvfs2y | 48 | 0 | 2026-12-17T00:54:01Z |
 
 ## X media leads from watched accounts (no X metrics)
 
@@ -81,69 +81,69 @@ No game identity or game-related virality has been verified for these posts.
 
 | Source | Query | Status | Qualified | Raw RSS items |
 |---|---|---|---:|---:|
-| bluesky | game prototype/latest | ok | 15 | — |
-| bluesky | game prototype/top | ok | 18 | — |
-| bluesky | indie game/latest | ok | 10 | — |
-| bluesky | indie game/top | ok | 9 | — |
-| bluesky | I made a game/latest | ok | 23 | — |
-| bluesky | I made a game/top | ok | 39 | — |
-| bluesky | game mechanic/latest | ok | 21 | — |
-| bluesky | game mechanic/top | ok | 25 | — |
+| bluesky | game mechanic/latest | ok | 24 | — |
+| bluesky | game mechanic/top | ok | 27 | — |
 | bluesky | physics game/latest | ok | 18 | — |
-| bluesky | physics game/top | ok | 19 | — |
-| bluesky | ゲーム開発/latest | ok | 6 | — |
-| bluesky | ゲーム開発/top | ok | 8 | — |
+| bluesky | physics game/top | ok | 18 | — |
+| bluesky | gameplay prototype/latest | ok | 22 | — |
+| bluesky | gameplay prototype/top | ok | 22 | — |
+| bluesky | making a game/latest | ok | 8 | — |
+| bluesky | making a game/top | ok | 6 | — |
+| bluesky | game dev/latest | ok | 6 | — |
+| bluesky | game dev/top | ok | 7 | — |
 | bluesky | ゲーム制作/latest | ok | 14 | — |
 | bluesky | ゲーム制作/top | ok | 20 | — |
-| fx-x-search | "my new game" since:2026-12-16/latest | error | — | — |
-| fx-x-search | "my new game" since:2026-12-14/media | error | — | — |
-| fx-x-search | "my new game" since:2026-12-10/top | error | — | — |
-| fx-x-search | "gameplay clip" since:2026-12-16/latest | error | — | — |
-| fx-x-search | "gameplay clip" since:2026-12-14/media | error | — | — |
-| fx-x-search | "gameplay clip" since:2026-12-10/top | error | — | — |
-| fx-x-search | "playtest" since:2026-12-16/latest | error | — | — |
-| fx-x-search | "playtest" since:2026-12-14/media | error | — | — |
-| fx-x-search | "playtest" since:2026-12-10/top | error | — | — |
-| fx-x-search | ゲームプレイ映像 since:2026-12-16/latest | error | — | — |
-| fx-x-search | ゲームプレイ映像 since:2026-12-14/media | error | — | — |
-| fx-x-search | ゲームプレイ映像 since:2026-12-10/top | error | — | — |
-| fx-x-search | 게임 개발 중 since:2026-12-16/latest | error | — | — |
-| fx-x-search | 게임 개발 중 since:2026-12-14/media | error | — | — |
-| fx-x-search | 게임 개발 중 since:2026-12-10/top | error | — | — |
-| fx-x-search | 独立游戏开发 since:2026-12-16/latest | error | — | — |
-| fx-x-search | 独立游戏开发 since:2026-12-14/media | error | — | — |
-| fx-x-search | 独立游戏开发 since:2026-12-10/top | error | — | — |
-| fx-x-search | new gameplay filter:videos min_faves:500 since:2026-12-16/latest | error | — | — |
-| fx-x-search | new gameplay filter:videos min_faves:500 since:2026-12-10/top | error | — | — |
-| fx-x-search | physics gameplay filter:videos min_faves:500 since:2026-12-16/latest | error | — | — |
-| fx-x-search | physics gameplay filter:videos min_faves:500 since:2026-12-10/top | error | — | — |
+| bluesky | ゲーム試作/latest | ok | 28 | — |
+| bluesky | ゲーム試作/top | ok | 30 | — |
+| fx-x-search | "I made this" game since:2026-12-16/latest | error | — | — |
+| fx-x-search | "I made this" game since:2026-12-14/media | error | — | — |
+| fx-x-search | "I made this" game since:2026-12-10/top | error | — | — |
+| fx-x-search | "game I am working on" since:2026-12-16/latest | error | — | — |
+| fx-x-search | "game I am working on" since:2026-12-14/media | error | — | — |
+| fx-x-search | "game I am working on" since:2026-12-10/top | error | — | — |
+| fx-x-search | "procedural game" since:2026-12-16/latest | error | — | — |
+| fx-x-search | "procedural game" since:2026-12-14/media | error | — | — |
+| fx-x-search | "procedural game" since:2026-12-10/top | error | — | — |
+| fx-x-search | ゲーム開発 since:2026-12-16/latest | error | — | — |
+| fx-x-search | ゲーム開発 since:2026-12-14/media | error | — | — |
+| fx-x-search | ゲーム開発 since:2026-12-10/top | error | — | — |
+| fx-x-search | hice un juego since:2026-12-16/latest | error | — | — |
+| fx-x-search | hice un juego since:2026-12-14/media | error | — | — |
+| fx-x-search | hice un juego since:2026-12-10/top | error | — | — |
+| fx-x-search | 게임을 만들었 since:2026-12-16/latest | error | — | — |
+| fx-x-search | 게임을 만들었 since:2026-12-14/media | error | — | — |
+| fx-x-search | 게임을 만들었 since:2026-12-10/top | error | — | — |
+| fx-x-search | gameplay footage filter:videos min_faves:500 since:2026-12-16/latest | error | — | — |
+| fx-x-search | gameplay footage filter:videos min_faves:500 since:2026-12-10/top | error | — | — |
+| fx-x-search | playable demo filter:videos min_faves:500 since:2026-12-16/latest | error | — | — |
+| fx-x-search | playable demo filter:videos min_faves:500 since:2026-12-10/top | error | — | — |
+| fx-x-search | from:BlendiByl since:2026-12-16/latest | error | — | — |
+| fx-x-search | from:BlendiByl since:2026-12-10/top | error | — | — |
 | fx-x-search | from:apekshik since:2026-12-16/latest | error | — | — |
 | fx-x-search | from:apekshik since:2026-12-10/top | error | — | — |
 | fx-x-search | from:kevin_t_ngo since:2026-12-16/latest | error | — | — |
 | fx-x-search | from:kevin_t_ngo since:2026-12-10/top | error | — | — |
 | fx-x-search | from:aniketjart since:2026-12-16/latest | error | — | — |
 | fx-x-search | from:aniketjart since:2026-12-10/top | error | — | — |
-| fx-x-search | from:IndieGameJoe since:2026-12-16/latest | error | — | — |
-| fx-x-search | from:IndieGameJoe since:2026-12-10/top | error | — | — |
 | fx-x-media | ID_XBOX | ok | 15 | 15 |
 | fx-x-media | Steam | ok | 15 | 15 |
 | fx-x-media | pandorioltd | ok | 15 | 15 |
-| fx-x-media | IGN | ok | 4 | 15 |
+| fx-x-media | IGN | ok | 6 | 15 |
 | fx-x-media | Roblox | ok | 15 | 15 |
 | fx-x-media | FortniteGame | limited | 0 | 0 |
 | fx-x-media | UnrealEngine | ok | 15 | 15 |
 | fx-x-media | itchio | ok | 15 | 15 |
-| bing-x-index | site:x.com "game prototype" video | limited | 0 | 7 |
+| bing-x-index | site:twitter.com "indie game" prototype | limited | 0 | 10 |
+| bing-x-index | "x.com" "new game" video | limited | 0 | 10 |
+| bing-x-index | site:x.com "game prototype" video | limited | 0 | 10 |
 | bing-x-index | site:x.com "indie game" "gameplay" | limited | 0 | 10 |
-| bing-x-index | site:twitter.com "I made a game" | limited | 0 | 7 |
-| bing-x-index | "x.com" "game mechanic" gameplay | limited | 0 | 10 |
-| google-news | "indie game" "viral" when:3d | limited | 0 | 3 |
 | google-news | "game prototype" "viral" when:7d | limited | 0 | 0 |
 | google-news | "game dev" "twitter" when:7d | limited | 0 | 3 |
-| reddit-index | site:reddit.com/r/IndieDev "game" when:7d | limited | 0 | 0 |
-| reddit-index | site:reddit.com/r/indiegames "prototype" when:7d | ok | 1 | 13 |
+| google-news | "インディーゲーム" "話題" when:3d | limited | 0 | 0 |
+| reddit-index | site:reddit.com/r/indiegames "prototype" when:7d | ok | 2 | 16 |
+| reddit-index | site:reddit.com/r/gamedev "gameplay" when:7d | ok | 11 | 93 |
 | mastodon | https://mastodon.gamedev.place/tags/indiedev.rss | ok | 1 | — |
-| mastodon | https://mastodon.gamedev.place/tags/gamedev.rss | ok | 1 | — |
+| mastodon | https://mastodon.gamedev.place/tags/gamedev.rss | ok | 0 | — |
 | hacker-news | game prototype | ok | 0 | — |
 | hacker-news | indie game | ok | 4 | — |
 | hacker-news | roblox | ok | 2 | — |
@@ -154,14 +154,14 @@ Raw search results help diagnose search providers returning unrelated pages.
 
 | Query | Result title | Result URL |
 |---|---|---|
+| site:twitter.com "indie game" prototype | Promise Healthcare | https://promisehealth.org |
+| site:twitter.com "indie game" prototype | Promise Healthcare / Careers | https://promisehealth.org/Careers |
+| "x.com" "new game" video | X. It’s what’s happening / X | https://x.com |
+| "x.com" "new game" video | X (@X) / X | https://x.com/X |
 | site:x.com "game prototype" video | Free Online Games at Poki - Play Now! | https://poki.com |
 | site:x.com "game prototype" video | Free Online Games on CrazyGames / Play Now! | https://crazygames.com |
-| site:x.com "indie game" "gameplay" | INDIE Definition & Meaning - Merriam-Webster | https://merriam-webster.com/dictionary/indie |
-| site:x.com "indie game" "gameplay" | Indie - Wikipedia | https://en.wikipedia.org/wiki/Indie |
-| site:twitter.com "I made a game" | Instagram | https://instagram.com |
-| site:twitter.com "I made a game" | Í - Wikipedia | https://en.wikipedia.org/wiki/%C3%8D |
-| "x.com" "game mechanic" gameplay | X. It’s what’s happening / X | https://x.com |
-| "x.com" "game mechanic" gameplay | X (@X) / X | https://x.com/X |
+| site:x.com "indie game" "gameplay" | Microsoft - Official Home Page | https://microsoft.com/en-us |
+| site:x.com "indie game" "gameplay" | Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps | https://microsoft.com |
 
 ## X-indexed status links (unverified candidates)
 
