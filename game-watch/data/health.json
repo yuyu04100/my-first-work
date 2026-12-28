@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-27T20:59:22Z",
+  "at": "2026-12-28T00:58:52Z",
   "status": "degraded_x_search",
   "x_index": {
     "attempts": 4,
     "hits": 0,
-    "raw_hits": 40,
+    "raw_hits": 37,
     "errors": 0,
     "indexed_candidate_status_urls": 0,
     "note": "No X metrics or complete X search API; zero indexed hits does not prove no virality"
   },
   "source_attempts": 66,
-  "source_ok": 21,
-  "source_errors": 38,
-  "unique_results": 214,
+  "source_ok": 24,
+  "source_errors": 35,
+  "unique_results": 222,
   "alert_attempts": 0,
-  "hours_since_previous_run": 4.38,
-  "state_bytes": 818152,
+  "hours_since_previous_run": 3.99,
+  "state_bytes": 820191,
   "fx_x_search": {
     "attempts": 30,
     "qualified_posts": 0,
@@ -77,8 +77,8 @@
   },
   "fx_x_media": {
     "accounts_attempted": 8,
-    "posts": 0,
-    "errors": 8,
+    "posts": 36,
+    "errors": 5,
     "limitation": "Only curated profile media feeds, not search across all X posts"
   }
 }
